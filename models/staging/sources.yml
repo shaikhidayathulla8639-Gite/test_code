@@ -1,7 +1,7 @@
 version: 2
 
 sources:
-  - name: datafeed_shared_schema
+  - name: SOURCE_TABLE_NAME
     database: "{{'PHARMA_MARKET_DEV'}}"
     schema: DBT_RAW
     tables:
