@@ -1,10 +1,12 @@
-version: 2
+{{ config(materialized='ephemeral') }}
 
-sources:
-  - name: SOURCE_TABLE_NAME
-    database: "{{'PHARMA_MARKET_DEV'}}"
-    schema: DBT_RAW
-    tables:
-      - name: RAW_CUSTOMERDATA
-      
-      - name: order
+WITH tb1 AS (
+    SELECT
+        id,
+        first_name,
+        last_name
+    FROM {{ source('SOURCE_TABLE_NAME', 'RAW_ORDERS') }}
+)
+
+SELECT *
+FROM tb1

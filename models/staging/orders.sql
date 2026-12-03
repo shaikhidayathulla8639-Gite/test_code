@@ -1,12 +1,12 @@
-{{ config(materialized='ephemeral') }}
 
-WITH tb1 AS (
-    SELECT
-        id,
-        first_name,
-        last_name
-    FROM {{ source('SOURCE_TABLE_NAME', 'RAW_ORDERS') }}
-)
+version: 2
 
-SELECT *
-FROM tb1
+sources:
+  - name: SOURCE_TABLE_NAME
+    database: PHARMA_MARKET_DEV
+    schema: DBT_DEV
+
+    tables:
+      - name: RAW_CUSTOMERDATA
+      - name: RAW_ORDERS
+
