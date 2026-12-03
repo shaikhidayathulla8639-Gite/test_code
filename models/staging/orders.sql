@@ -1,4 +1,4 @@
-{{ config(materialized='ephemeral') }}
+{{ config(materialized='VIEW') }}
 
 WITH tb1 AS (
     SELECT
