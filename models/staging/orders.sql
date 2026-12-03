@@ -1,4 +1,3 @@
-    
 {{ config(materialized='table') }}
 
 WITH tb1 AS (
@@ -6,7 +5,7 @@ WITH tb1 AS (
         id,
         order_date,
         user_id
-    FROM {{ source('SOURCE_TABLE_NAME', 'order') }}
+    FROM {{ source('SOURCE_TABLE_NAME', 'RAW_ORDERS') }}
 )
 
 SELECT *

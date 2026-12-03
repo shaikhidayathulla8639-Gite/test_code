@@ -1,9 +1,12 @@
+
 version: 2
 
 sources:
   - name: SOURCE_TABLE_NAME
-    database: "{{'PHARMA_MARKET_DEV'}}"
+    database: PHARMA_MARKET_DEV
     schema: DBT_RAW
+
     tables:
       - name: RAW_CUSTOMERDATA
-       name: order
+      - name: RAW_ORDERS
+
