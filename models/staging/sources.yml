@@ -6,3 +6,4 @@ sources:
     schema: DBT_RAW
     tables:
       - name: RAW_CUSTOMERDATA
+       name: order
