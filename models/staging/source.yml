@@ -1,8 +1,9 @@
+
 version: 2
 
 sources:
   - name: source_table_name
-    database: PHARMA_MARKET_DEV
+    database: DBT_PROJECT
     schema: RAW_DBT_SC
 
     tables:
