@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: source_table_name
+    database: PHARMA_MARKET_DEV
+    schema: RAW_DBT_SC
+
+    tables:
+      - name: raw_orders
+      - name: raw_customerdata
