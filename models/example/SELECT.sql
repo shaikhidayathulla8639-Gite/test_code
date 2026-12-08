@@ -1,3 +1,9 @@
+{{
+    config(
+         materialized = 'table'
+    )
+}}
+
 SELECT
     CUSTOMER_ID,
     INITCAP(TRIM(CUSR_NAME)) AS CUSTOMER_FULL_NAME,
