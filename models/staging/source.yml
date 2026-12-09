@@ -1,4 +1,3 @@
-
 version: 2
 
 sources:
@@ -7,6 +6,5 @@ sources:
     schema: RAW_DBT_SC
 
     tables:
-      - name: raw_orders
-      - name:  CUSTOMER
- 
+      - name: CUSTOMER
+      - name: RAW_ORDERS
