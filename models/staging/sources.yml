@@ -9,5 +9,8 @@ sources:
       - name: raw_customerdata
       
       - name: raw_orders
+       
+      - name: customers
+      
     
 
