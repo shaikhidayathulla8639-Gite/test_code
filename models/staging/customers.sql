@@ -1,14 +1,11 @@
-{{ config(materialized='ephemeral') }}
+{{ config(materialized='table') }}
 
 WITH tb1 AS (
-
     SELECT
-        id,
-        first_name,
-        last_name
-
+        ID,
+        FIRST_NAME,
+        LAST_NAME
     FROM {{ source('source_table_name', 'raw_customerdata') }}
-
 )
 
 SELECT *

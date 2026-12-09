@@ -1,15 +1,14 @@
+
 {{ config(materialized='view') }}
 
-WITH tb1 AS (
-
+WITH tbl AS (
     SELECT
-        ID AS ORDER_ID,
-        ORDER_DATE,
-        USER_ID
-
+        id AS order_id,
+        user_id AS customer_id,
+        order_date,
+        status
     FROM {{ source('source_table_name', 'raw_orders') }}
-
 )
 
 SELECT *
-FROM tb1
+FROM tbl

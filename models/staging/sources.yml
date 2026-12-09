@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: source_table_name
+    database: "{{('dbt_project')}}"
+    schema: raw_dbt_sc
+
+    tables:
+      - name: raw_customerdata
+      
+      - name: raw_orders
+       
+      - name: customers
+      
+    
+
