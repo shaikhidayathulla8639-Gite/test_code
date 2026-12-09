@@ -7,7 +7,7 @@ WITH tb1 AS (
         ORDER_DATE,
         USER_ID
 
-    FROM {{ source('source_table_name', 'raw_orders') }}
+    FROM {{ source('source_table_name', 'RAW_ORDERS') }}
 
 )
 
