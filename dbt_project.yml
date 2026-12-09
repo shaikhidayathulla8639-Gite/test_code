@@ -42,5 +42,5 @@ models:
       +materialized: table
     staging:
       +materialized: table
-    snapshots:
+     snapshots:
     +target_schema: snapshots_schema
