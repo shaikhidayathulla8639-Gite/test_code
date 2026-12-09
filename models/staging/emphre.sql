@@ -7,7 +7,7 @@ WITH tb1 AS (
         first_name,
         last_name
 
-    FROM {{ source('source_table_name', 'CUSTOMER') }}
+    FROM {{ source('source_table_name', 'raw_orders') }}
 
 )
 
