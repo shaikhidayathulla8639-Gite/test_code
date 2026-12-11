@@ -10,7 +10,7 @@ sources:
       
       - name: raw_orders
        
-      - name: customers
+      - name: customer
       
     
 

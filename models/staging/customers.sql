@@ -1,12 +1,13 @@
-{{ config(materialized='table') }}
 
-WITH tb1 AS (
-    SELECT
-        ID,
-        FIRST_NAME,
-        LAST_NAME
-    FROM {{ source('source_table_name', 'raw_customerdata') }}
-)
+{{ config(
+    materialized='table',
+    transient=false
+) }}
 
-SELECT *
-FROM tb1
+SELECT
+    CUSTOMER_ID,
+    CUSR_NAME,
+    CITY,
+    SALARY
+FROM {{ source('source_table_name', 'customers') }}
+
