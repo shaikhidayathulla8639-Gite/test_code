@@ -9,5 +9,5 @@ SELECT
     CUSR_NAME,
     CITY,
     SALARY
-FROM {{ source('source_table_name', 'customers') }}
+FROM {{ source('source_table_name', 'customer') }}
 
