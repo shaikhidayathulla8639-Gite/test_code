@@ -7,13 +7,27 @@ sources:
 
     tables:
       - name: raw_customerdata
-      
-      - name: raw_orders
-       
-      - name: customer
-      
-      - name: customers
-      
-      
-    
 
+      - name: raw_orders
+        columns:
+          - name: ID
+            data_tests:
+              - not_null
+              - unique
+
+          - name: status
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['placed', 'shipped', 'completed', 'returned', 'return_pending', 'processed','not processed']
+
+          - name: user_id
+            data_tests:
+              - relationships:
+                  arguments:
+                    to: ref('customers')
+                    field: id
+
+      - name: customer
+
+      - name: customers
