@@ -1,0 +1,23 @@
+ - name: weekly_metrics
+    label: Hidayathulla
+    type: dashboard
+    maturity: high
+    description: 
+     For more exposure about project details
+
+    depends_on:
+      - ref('final_business')
+      - ref('pre_post_model')
+      - ref('snap_customers_timestamp2')
+      - ref('snap_orders_check')
+      - ref('snap_orders_checks')
+      - ref('source_table_name')
+      - source('source('source_table_name', 'customer')
+      - source(''source_table_name', 'raw_orders')
+       
+  
+  
+    owner:
+      name:  Hidayathulla
+      email: Hidayathulla8639@gmail.com
+
