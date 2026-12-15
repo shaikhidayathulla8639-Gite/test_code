@@ -1,9 +1,16 @@
- - name: weekly_metrics
-    label: Hidayathulla
+version: 2
+
+exposures:
+  - name: weekly_metrics
+    label: Hidayathulla Weekly Metrics
     type: dashboard
     maturity: high
-    description: 
-     For more exposure about project details
+    description: |
+      Weekly business metrics dashboard.
+      Provides project details, customer information,
+      order analysis, and business performance metrics.
+      Documents end-user data products and their dependencies
+      within the dbt DAG.
 
     depends_on:
       - ref('final_business')
@@ -11,13 +18,9 @@
       - ref('snap_customers_timestamp2')
       - ref('snap_orders_check')
       - ref('snap_orders_checks')
-      - ref('source_table_name')
-      - source('source('source_table_name', 'customer')
-      - source(''source_table_name', 'raw_orders')
-       
-  
-  
-    owner:
-      name:  Hidayathulla
-      email: Hidayathulla8639@gmail.com
+      - source('source_table_name', 'customer')
+      - source('source_table_name', 'raw_orders')
 
+    owner:
+      name: Hidayathulla
+      email: Hidayathulla8639@gmail.com
